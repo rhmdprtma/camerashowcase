@@ -48,12 +48,13 @@ Dibikin pake HTML + CSS + JS doang, 1 file, ringan.
 git clone https://github.com/rhmdprtma/camerashowcase.git
 cd camerashowcase
 # double klik index.html
-
+```
 📁 File
+```
 camerashowcase/
 ├── index.html
 └── README.md
-
+```
 👨‍💻 Author
 Tama-ID / rhmdprtma
  •  github.com
