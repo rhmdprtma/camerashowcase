@@ -49,17 +49,16 @@ git clone https://github.com/rhmdprtma/camerashowcase.git
 cd camerashowcase
 # double klik index.html
 ```
-📁 File
+## 📁 File
 ```
 camerashowcase/
 ├── index.html
 └── README.md
 ```
-👨‍💻 Author
-```
-Tama-ID / rhmdprtma
- •  github.com
-```
+## 👨‍💻 Author
+- Tama-ID / rhmdprtma
+- •  github.com
+ 
 
 ⚠️ Disclaimer
 Bukan situs resmi Apple. Data dari Apple.com & review iPhone 18 Pro.
