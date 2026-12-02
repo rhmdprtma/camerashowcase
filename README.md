@@ -56,8 +56,10 @@ camerashowcase/
 └── README.md
 ```
 👨‍💻 Author
+```
 Tama-ID / rhmdprtma
  •  github.com
+```
 
 ⚠️ Disclaimer
 Bukan situs resmi Apple. Data dari Apple.com & review iPhone 18 Pro.
